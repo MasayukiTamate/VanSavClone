@@ -1,0 +1,124 @@
+{
+    "player": {
+        "hp": 100,
+        "speed": 2.5
+    },
+    "enemies": {
+        "goblin": {
+            "hp": 10,
+            "damage": 10,
+            "speed": 1.2,
+            "radius": 15,
+            "color": "#8b4513",
+            "xpValue": 1
+        },
+        "wolf": {
+            "hp": 5,
+            "damage": 15,
+            "speed": 2.5,
+            "radius": 10,
+            "color": "#808080",
+            "xpValue": 2
+        },
+        "boar": {
+            "hp": 30,
+            "damage": 40,
+            "speed": 1.0,
+            "radius": 18,
+            "color": "#556b2f",
+            "xpValue": 5
+        },
+        "wizard": {
+            "hp": 15,
+            "damage": 10,
+            "speed": 0,
+            "radius": 14,
+            "color": "#9370db",
+            "xpValue": 3
+        },
+        "boss_goblin": {
+            "hp": 500,
+            "damage": 30,
+            "speed": 0.8,
+            "radius": 30,
+            "color": "#4b0082",
+            "xpValue": 100
+        }
+    },
+    "weapons": {
+        "whip": {
+            "name": "鞭",
+            "damage": 20,
+            "cooldown": 1200,
+            "projectileCount": 1,
+            "speed": 0,
+            "growth": {
+                "damage": 5,
+                "cooldown": -50,
+                "projectileCount": 0.2
+            }
+        },
+        "cross": {
+            "name": "十字架",
+            "damage": 15,
+            "cooldown": 1500,
+            "projectileCount": 1,
+            "speed": 5,
+            "growth": {
+                "damage": 3,
+                "cooldown": -100,
+                "projectileCount": 0.5
+            }
+        },
+        "garlic": {
+            "name": "にんにく",
+            "damage": 1,
+            "cooldown": 100,
+            "projectileCount": 1,
+            "speed": 0,
+            "growth": {
+                "damage": 0.5,
+                "radius": 10
+            }
+        },
+        "axe": {
+            "name": "斧",
+            "damage": 40,
+            "cooldown": 2000,
+            "projectileCount": 1,
+            "speed": 4,
+            "growth": {
+                "damage": 10,
+                "cooldown": -150,
+                "projectileCount": 0.3
+            }
+        },
+        "holy_water": {
+            "name": "聖水",
+            "damage": 10,
+            "cooldown": 1800,
+            "projectileCount": 1,
+            "speed": 3,
+            "growth": {
+                "damage": 4,
+                "cooldown": -100,
+                "projectileCount": 0.5
+            }
+        },
+        "lightning": {
+            "name": "雷",
+            "damage": 100,
+            "cooldown": 3000,
+            "projectileCount": 1,
+            "speed": 0,
+            "growth": {
+                "damage": 20,
+                "cooldown": -200,
+                "projectileCount": 1
+            }
+        }
+    },
+    "features": {
+        "packSpawning": true
+    }
+}

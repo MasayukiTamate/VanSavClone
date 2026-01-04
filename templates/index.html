@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5分間サバイバル - ヴァンサバクローン</title>
+    <!-- 
+        ゲームのメイン画面となるHTMLファイルなのじゃ。
+        Canvas要素を使ってゲームを描画していくのじゃ。
+    -->
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            overflow: hidden; /* スクロールバーを出さないようにするのじゃ */
+            background-color: #1a1a1a;
+            color: #ffffff;
+            font-family: 'Arial', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+        #game-container {
+            position: relative;
+            border: 4px solid #444;
+            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+        }
+        #game-canvas {
+            background-color: #222;
+            display: block;
+        }
+        #ui-layer {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            pointer-events: none; /* UIの背後の操作を邪魔しないようにするのじゃ */
+        }
+    </style>
+</head>
+<body>
+    <h1>5分間サバイバル</h1>
+    <div id="game-container">
+        <canvas id="game-canvas" width="800" height="600"></canvas>
+        <div id="ui-layer">
+            <div>経過時間: <span id="timer">0:00</span></div>
+            <div>HP: <span id="hp">100</span></div>
+        </div>
+    </div>
+
+    <!-- ゲームのロジックを読み込むのじゃ。まずは基礎から。 -->
+    <script src="{{ url_for('static', filename='js/game.js') }}"></script>
+</body>
+</html>
